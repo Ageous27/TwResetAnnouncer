@@ -1,0 +1,6 @@
+## Interface: 11200
+## Title: TwResetAnnouncer
+## Notes: Announces dungeon reset messages to party.
+## Author: Codex
+## Version: 1.0.0
+TwResetAnnouncer.lua
